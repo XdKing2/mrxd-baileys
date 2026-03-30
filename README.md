@@ -3,7 +3,7 @@
   <p>A WebSocket-based JavaScript library for interacting with the WhatsApp Web API</p>
   
   [![npm version](https://img.shields.io/npm/v/mrxd-baileys.svg)](https://www.npmjs.com/package/mrxd-baileys)
-  [![npm downloads](https://img.shields.io/npm/dm/gifted-baileys.svg)](https://www.npmjs.com/package/mrxd-baileys)
+  [![npm downloads](https://img.shields.io/npm/dm/mrxd-baileys.svg)](https://www.npmjs.com/package/mrxd-baileys)
   [![License](https://img.shields.io/npm/l/mrxd-baileys.svg)](https://github.com/XdKing2/mrxd-baileys/blob/main/LICENSE)
 </div>
 
